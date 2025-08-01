@@ -1,0 +1,25 @@
+name: TreasureHunt
+version: '${version}'
+main: fr.maxgrz.plugins.TreasureHuntPlugin
+api-version: '1.21'
+folia-supported: true
+description: Plugin de chasse au trésor pour Minecraft Folia
+author: Maximilien Grzeczka
+
+commands:
+  treasure:
+    description: Commandes de chasse au trésor
+    usage: /treasure <join|leave|stats|top|compass>
+    permission: treasurehunt.player
+  treasureadmin:
+    description: Commandes admin pour chasse au trésor
+    usage: /treasureadmin <start|stop>
+    permission: treasurehunt.admin
+
+permissions:
+  treasurehunt.player:
+    description: Utiliser les commandes joueur
+    default: true
+  treasurehunt.admin:
+    description: Utiliser les commandes admin
+    default: op

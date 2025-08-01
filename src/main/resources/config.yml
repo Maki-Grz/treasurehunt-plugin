@@ -1,0 +1,38 @@
+game:
+  default-duration: 600
+  max-treasures: 5
+  spawn-radius: 100
+  respawn-delay: 1
+
+points:
+  common: 10      # Coffre normal
+  rare: 25        # Coffre ender
+  legendary: 50   # Beacon
+
+  speed-bonus: 5    # Si trouvé en moins de 30 secondes
+  distance-bonus: 10 # Si plus de 100 blocs du spawn
+
+rewards:
+  winner:
+    - "diamond 5"
+    - "experience 100"
+  participant:
+    - "gold_ingot 2"
+    - "experience 50"
+
+messages:
+  game-start: "🎉 CHASSE AU TRÉSOR COMMENCÉE !"
+  game-end: "🏁 CHASSE AU TRÉSOR TERMINÉE !"
+  join-success: "🎉 Tu as rejoint la chasse au trésor !"
+  leave-success: "👋 Tu as quitté la chasse au trésor !"
+  no-permission: "❌ Tu n'as pas la permission !"
+  already-in-game: "⚠️ Tu participes déjà à la chasse !"
+  not-in-game: "❌ Tu ne participes pas à la chasse !"
+  no-active-game: "❌ Aucune chasse au trésor en cours !"
+
+database:
+  type: "sqlite"
+
+performance:
+  auto-save-interval: 5
+  cleanup-old-games: 30
